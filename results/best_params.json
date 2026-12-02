@@ -1,0 +1,12 @@
+{
+  "naive_week": {},
+  "naive_day": {},
+  "ridge": {
+    "alpha": 1.0
+  },
+  "rf": {
+    "max_features": 0.66,
+    "min_samples_leaf": 20,
+    "max_depth": null
+  }
+}
